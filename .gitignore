@@ -1,26 +1,43 @@
-# Model checkpoints (large files)
+# ── Project-specific ─────────────────────────────────────────────────────────
 *.pth
 *.pt
 *.ckpt
-
-# Generated predictions and submissions
 predictions/
 submission.csv
 submission*.csv
-
-# Dataset (never commit raw data)
 dlp-jan-2026-nppe-3/
+version_1.ipynb
+version_2.ipynb
 
-# Jupyter artifacts
-.ipynb_checkpoints/
+# ── Python ────────────────────────────────────────────────────────────────────
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
 
-# OS artifacts
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ── Environments ──────────────────────────────────────────────────────────────
+.env
+.venv
+venv/
+env/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
 
-# Frozen run logs (too large, kept locally)
-version_1.ipynb
-version_2.ipynb
+# ── Tools ─────────────────────────────────────────────────────────────────────
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
