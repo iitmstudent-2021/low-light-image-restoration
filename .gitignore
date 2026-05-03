@@ -3,11 +3,7 @@
 *.pt
 *.ckpt
 predictions/
-submission.csv
-submission*.csv
 dlp-jan-2026-nppe-3/
-version_1.ipynb
-version_2.ipynb
 
 # ── Python ────────────────────────────────────────────────────────────────────
 __pycache__/
