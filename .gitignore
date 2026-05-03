@@ -1,0 +1,26 @@
+# Model checkpoints (large files)
+*.pth
+*.pt
+*.ckpt
+
+# Generated predictions and submissions
+predictions/
+submission.csv
+submission*.csv
+
+# Dataset (never commit raw data)
+dlp-jan-2026-nppe-3/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Frozen run logs (too large, kept locally)
+version_1.ipynb
+version_2.ipynb
